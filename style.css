@@ -1,0 +1,327 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f7fb;
+    color: #222;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+header h2 {
+    color: #6c35d9;
+}
+
+nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #333;
+}
+
+.hero {
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    background: linear-gradient(120deg, #eee6ff, #ffffff);
+}
+
+.hero h1 {
+    font-size: 42px;
+    max-width: 650px;
+    color: #402080;
+}
+
+.hero p {
+    font-size: 18px;
+    margin: 20px 0;
+    max-width: 600px;
+}
+
+button {
+    background: #6c35d9;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #5124a8;
+}
+
+.form-section {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.form-box {
+    background: white;
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+select,
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.form-box button {
+    margin-top: 25px;
+    width: 100%;
+}
+
+#recommendations {
+    padding: 60px 10%;
+    text-align: center;
+    background: #eee6ff;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    width: 280px;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    color: #5b2bb8;
+    margin-bottom: 10px;
+}
+
+.card p {
+    margin: 8px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #222;
+    color: white;
+}
+.details-section {
+    padding: 60px 10%;
+    text-align: center;
+    background: white;
+}
+
+.details-box {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 35px;
+    background: #f5f1ff;
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+.details-box h3 {
+    color: #5b2bb8;
+    margin-bottom: 20px;
+}
+
+.details-box p {
+    margin: 12px 0;
+    line-height: 1.6;
+}
+
+.apply-button {
+    display: inline-block;
+    margin-top: 20px;
+    background: #6c35d9;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 7px;
+    text-decoration: none;
+}
+/* Student Dashboard */
+
+.dashboard-section {
+    padding: 60px 10%;
+    text-align: center;
+    background: #f5f1ff;
+}
+
+.dashboard-section h2 {
+    color: #402080;
+    font-size: 32px;
+}
+
+.dashboard-welcome {
+    margin: 10px 0 30px;
+    color: #666;
+    font-size: 17px;
+}
+
+.dashboard-cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.dashboard-card {
+    background: white;
+    width: 220px;
+    min-height: 130px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+.dashboard-card h3 {
+    color: #5b2bb8;
+    margin-bottom: 15px;
+}
+
+.dashboard-card p {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.dashboard-actions {
+    margin-top: 30px;
+}
+
+.dashboard-actions button {
+    margin: 8px;
+}
+/* Recommendation Match Score */
+
+.match-score {
+    display: inline-block;
+    margin: 10px 0;
+    padding: 8px 15px;
+    border-radius: 20px;
+    background: #e7f7ee;
+    color: #16804b;
+    font-weight: bold;
+}
+
+.reason-list {
+    padding-left: 20px;
+    margin: 10px 0;
+}
+
+.reason-list li {
+    margin: 7px 0;
+    color: #555;
+}
+
+.recommended {
+    color: #16804b;
+    font-weight: bold;
+    margin: 15px 0;
+}
+/* Login Section */
+
+.login-section {
+    padding: 70px 10%;
+    background: #eee6ff;
+    text-align: center;
+}
+
+.login-box {
+    max-width: 450px;
+    margin: auto;
+    padding: 35px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+}
+
+.login-box h2 {
+    color: #402080;
+    margin-bottom: 10px;
+}
+
+.login-box p {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 13px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+}
+
+.login-box button {
+    width: 100%;
+    margin-top: 15px;
+}
+
+#loginMessage {
+    margin-top: 15px;
+    font-weight: bold;
+}
+.document-list {
+    padding-left: 20px;
+    margin: 12px 0 25px;
+}
+
+.document-list li {
+    margin: 8px 0;
+    color: #555;
+}
+
+.application-steps {
+    padding-left: 25px;
+    margin: 12px 0 25px;
+}
+
+.application-steps li {
+    margin: 8px 0;
+    color: #555;
+}
+
+.details-box h4 {
+    color: #5b2bb8;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.apply-button {
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+}
